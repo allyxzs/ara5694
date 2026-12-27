@@ -1,0 +1,33 @@
+{
+ "n": 5694,
+ "name": "Workplace Safety Basics Curator",
+ "function": "workplace safety basics curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#ffb703",
+ "layout": "cross",
+ "port": 56940,
+ "defaults": [
+  46.0,
+  11.5,
+  2.0,
+  9.0
+ ],
+ "result": [
+  34.5,
+  3.83,
+  29.5,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (workplace safety routines)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M30 52 a30 30 0 0 1 60 0 M20 52 h80 v10 H20 Z M44 38 v-8 h32 v8\" fill=\"none\" stroke=\"#ffb703\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M44 84 h32 M44 98 h20\" stroke=\"#ffb703\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
