@@ -1,0 +1,10 @@
+name: ara5694
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Workplace Safety Basics Curator — workplace safety basics curator with annotated selection, criteria, personal rankings and local recommendations (ARA 5694, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5694:
+    main: src/main.cr
